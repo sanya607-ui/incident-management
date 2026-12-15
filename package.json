@@ -28,5 +28,7 @@
       }
     }
   },
-  "dependencies": {}
+  "dependencies": {
+    "@cap-js/change-tracking": "^2.2.3"
+  }
 }
